@@ -229,8 +229,9 @@ mongoose
   .connect(uri)
   .then(() => {
     console.log("DB CONNECTED");
-    app.listen(PORT, () => {
-      console.log("app strted");
+
+    app.listen(PORT, "0.0.0.0", () => {
+      console.log(`Server running on port ${PORT}`);
     });
   })
   .catch((err) => {
@@ -238,9 +239,9 @@ mongoose
   });
 
 
-app.listen(PORT,()=>{
+/*app.listen(PORT,()=>{
     console.log("app strted");
     mongoose.connect(uri);
 
     console.log("DB CONNECTED");
-});
+});*/
