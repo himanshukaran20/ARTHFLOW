@@ -6,64 +6,64 @@ function Ticket() {
         <h1 className="fs-2">To create a ticket, select a relevant topic</h1>
         <div className="col-4 p-5 mt-5 mb-5">
           <h4 className="">
-            <i class="fa fa-plus-circle" aria-hidden="true"></i> Account Opening
+            <i className="fa fa-plus-circle" aria-hidden="true"></i> Account Opening
           </h4>
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Online Account Opening
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Offline Account Opening
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Company, Partnership and HUF Account
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Opening
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             NRI Account Opening
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Charges at Zerodha
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Zerodha IDFC FIRST Bank 3-in-1 Account
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Getting Started
-          </a>
+          </span>
           <br />
         </div>
         <div className="col-4 p-5 mt-5 mb-5">
           <h4 className="">
             <i class="fa fa-user" aria-hidden="true"></i>Your Zerodha Account 
           </h4>
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Login Credentials
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Account Modification and Segment addition
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             DP ID and bank details
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Your Profile 
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Transfer and conversion of shares
-          </a>
+          </span>
           <br />
          
         </div>
@@ -71,62 +71,62 @@ function Ticket() {
           <h4 className="">
            <i class="fa fa-bar-chart" aria-hidden="true"></i>Kite
           </h4>
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Margin/leverage, Product and Order types
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Kite Web and Mobile
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Trading FAQs
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Corporate Actions
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Sentinel
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Kite API
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             PI and other platform
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Stockreports+
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             GTT
-          </a>
+          </span>
           <br />
         </div>
         <div className="col-4 p-5 mt-5 mb-5">
           <h4 className="">
            <i class="fa fa-credit-card" aria-hidden="true"></i> Funds
           </h4>
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Add money
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Withdraw money
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Add bank accounts
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             eMandates
-          </a>
+          </span>
           <br />
           
         </div>
@@ -134,29 +134,29 @@ function Ticket() {
           <h4 className="">
          <i class="fa fa-circle-o-notch" aria-hidden="true"></i> Console
           </h4>
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Portfolio
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Corporate actions
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Funds statement
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Reports
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Profile
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Segments
-          </a>
+          </span>
           <br />
          
         </div>
@@ -164,29 +164,29 @@ function Ticket() {
           <h4 className="">
            <i class="fa fa-circle-thin" aria-hidden="true"></i> Coin
           </h4>
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Mutual funds
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             National Pension Scheme (NPS)
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Fixed Deposit (FD)
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Features on Coin
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             Payments and Orders
-          </a>
+          </span>
           <br />
-          <a href="" style={{ textDecoration: "none", lineHeight: "2.5" }}>
+          <span style={{ textDecoration: "none", lineHeight: "2.5", color: "#387ed1", display: "inline-block" }}>
             General
-          </a>
+          </span>
           <br />
          
         </div>
